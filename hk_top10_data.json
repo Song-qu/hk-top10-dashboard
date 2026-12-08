@@ -43208,5 +43208,407 @@
       "chg_pct": -6.05,
       "amount_yi": 8.89
     }
+  ],
+  "2026/12/08": [
+    {
+      "rank": 1,
+      "name": "腾讯控股",
+      "code": "00700.HK",
+      "close": 349.39999,
+      "chg_pct": 3.01,
+      "amount_yi": 78.44
+    },
+    {
+      "rank": 2,
+      "name": "智谱",
+      "code": "02513.HK",
+      "close": 387.39999,
+      "chg_pct": 12.75,
+      "amount_yi": 76.71
+    },
+    {
+      "rank": 3,
+      "name": "MINIMAX-W",
+      "code": "00100.HK",
+      "close": 170.0,
+      "chg_pct": -2.19,
+      "amount_yi": 59.29
+    },
+    {
+      "rank": 4,
+      "name": "小米集团-Ｗ",
+      "code": "01810.HK",
+      "close": 24.96,
+      "chg_pct": 3.14,
+      "amount_yi": 44.05
+    },
+    {
+      "rank": 5,
+      "name": "阿里巴巴-Ｗ",
+      "code": "09988.HK",
+      "close": 85.8,
+      "chg_pct": 1.48,
+      "amount_yi": 40.96
+    },
+    {
+      "rank": 6,
+      "name": "中芯国际",
+      "code": "00981.HK",
+      "close": 51.9,
+      "chg_pct": 0.58,
+      "amount_yi": 38.22
+    },
+    {
+      "rank": 7,
+      "name": "华虹宏力",
+      "code": "01347.HK",
+      "close": 78.4,
+      "chg_pct": 2.08,
+      "amount_yi": 32.86
+    },
+    {
+      "rank": 8,
+      "name": "美团-Ｗ",
+      "code": "03690.HK",
+      "close": 67.8,
+      "chg_pct": 2.65,
+      "amount_yi": 22.84
+    },
+    {
+      "rank": 9,
+      "name": "建设银行",
+      "code": "00939.HK",
+      "close": 9.81,
+      "chg_pct": -0.25,
+      "amount_yi": 20.84
+    },
+    {
+      "rank": 10,
+      "name": "长飞光纤光缆",
+      "code": "06869.HK",
+      "close": 84.0,
+      "chg_pct": 3.83,
+      "amount_yi": 19.66
+    },
+    {
+      "rank": 11,
+      "name": "友邦保险",
+      "code": "01299.HK",
+      "close": 76.25,
+      "chg_pct": 1.94,
+      "amount_yi": 17.76
+    },
+    {
+      "rank": 12,
+      "name": "宁德时代",
+      "code": "03750.HK",
+      "close": 295.79999,
+      "chg_pct": -4.83,
+      "amount_yi": 17.18
+    },
+    {
+      "rank": 13,
+      "name": "比亚迪股份",
+      "code": "01211.HK",
+      "close": 55.0,
+      "chg_pct": -2.57,
+      "amount_yi": 16.1
+    },
+    {
+      "rank": 14,
+      "name": "中际旭创",
+      "code": "03308.HK",
+      "close": 510.0,
+      "chg_pct": 0.0,
+      "amount_yi": 15.97
+    },
+    {
+      "rank": 15,
+      "name": "百度集团-Ｗ",
+      "code": "09888.HK",
+      "close": 61.95,
+      "chg_pct": -0.88,
+      "amount_yi": 15.77
+    },
+    {
+      "rank": 16,
+      "name": "香港交易所",
+      "code": "00388.HK",
+      "close": 368.39999,
+      "chg_pct": 1.49,
+      "amount_yi": 13.93
+    },
+    {
+      "rank": 17,
+      "name": "联想集团",
+      "code": "00992.HK",
+      "close": 19.09,
+      "chg_pct": 4.03,
+      "amount_yi": 13.76
+    },
+    {
+      "rank": 18,
+      "name": "网易",
+      "code": "09999.HK",
+      "close": 165.5,
+      "chg_pct": 2.29,
+      "amount_yi": 13.74
+    },
+    {
+      "rank": 19,
+      "name": "紫金矿业",
+      "code": "02899.HK",
+      "close": 25.64,
+      "chg_pct": 2.23,
+      "amount_yi": 12.9
+    },
+    {
+      "rank": 20,
+      "name": "工商银行",
+      "code": "01398.HK",
+      "close": 7.56,
+      "chg_pct": -0.72,
+      "amount_yi": 12.41
+    },
+    {
+      "rank": 21,
+      "name": "药明生物",
+      "code": "02269.HK",
+      "close": 47.68,
+      "chg_pct": 4.75,
+      "amount_yi": 11.78
+    },
+    {
+      "rank": 22,
+      "name": "中国银行",
+      "code": "03988.HK",
+      "close": 5.695,
+      "chg_pct": -1.47,
+      "amount_yi": 11.65
+    },
+    {
+      "rank": 23,
+      "name": "建滔积层板",
+      "code": "01888.HK",
+      "close": 23.78,
+      "chg_pct": 1.45,
+      "amount_yi": 10.71
+    },
+    {
+      "rank": 24,
+      "name": "贝壳-Ｗ",
+      "code": "02423.HK",
+      "close": 50.05,
+      "chg_pct": 3.54,
+      "amount_yi": 10.63
+    },
+    {
+      "rank": 25,
+      "name": "药明康德",
+      "code": "02359.HK",
+      "close": 203.2,
+      "chg_pct": 4.26,
+      "amount_yi": 10.51
+    },
+    {
+      "rank": 26,
+      "name": "中国平安",
+      "code": "02318.HK",
+      "close": 51.9,
+      "chg_pct": 0.68,
+      "amount_yi": 10.31
+    },
+    {
+      "rank": 27,
+      "name": "康方生物",
+      "code": "09926.HK",
+      "close": 90.1,
+      "chg_pct": 1.58,
+      "amount_yi": 9.93
+    },
+    {
+      "rank": 28,
+      "name": "华润啤酒",
+      "code": "00291.HK",
+      "close": 22.54,
+      "chg_pct": 0.81,
+      "amount_yi": 9.63
+    },
+    {
+      "rank": 29,
+      "name": "百济神州",
+      "code": "06160.HK",
+      "close": 270.20001,
+      "chg_pct": 1.05,
+      "amount_yi": 8.84
+    },
+    {
+      "rank": 30,
+      "name": "中银香港",
+      "code": "02388.HK",
+      "close": 44.68,
+      "chg_pct": 1.87,
+      "amount_yi": 8.22
+    },
+    {
+      "rank": 31,
+      "name": "快手-Ｗ",
+      "code": "01024.HK",
+      "close": 20.9,
+      "chg_pct": 0.97,
+      "amount_yi": 8.18
+    },
+    {
+      "rank": 32,
+      "name": "壁仞科技",
+      "code": "06082.HK",
+      "close": 17.89,
+      "chg_pct": 1.19,
+      "amount_yi": 7.86
+    },
+    {
+      "rank": 33,
+      "name": "中国财险",
+      "code": "02328.HK",
+      "close": 16.92,
+      "chg_pct": -1.69,
+      "amount_yi": 7.5
+    },
+    {
+      "rank": 34,
+      "name": "紫金黄金国际",
+      "code": "02259.HK",
+      "close": 119.5,
+      "chg_pct": 3.28,
+      "amount_yi": 7.48
+    },
+    {
+      "rank": 35,
+      "name": "信达生物",
+      "code": "01801.HK",
+      "close": 89.5,
+      "chg_pct": 1.99,
+      "amount_yi": 7.43
+    },
+    {
+      "rank": 36,
+      "name": "西普尼",
+      "code": "02583.HK",
+      "close": 26.8,
+      "chg_pct": -66.75,
+      "amount_yi": 7.14
+    },
+    {
+      "rank": 37,
+      "name": "中国神华",
+      "code": "01088.HK",
+      "close": 39.46,
+      "chg_pct": 0.77,
+      "amount_yi": 7.01
+    },
+    {
+      "rank": 38,
+      "name": "建滔集团",
+      "code": "00148.HK",
+      "close": 37.9,
+      "chg_pct": 0.11,
+      "amount_yi": 6.94
+    },
+    {
+      "rank": 39,
+      "name": "中国生物制药",
+      "code": "01177.HK",
+      "close": 6.035,
+      "chg_pct": -0.25,
+      "amount_yi": 6.9
+    },
+    {
+      "rank": 40,
+      "name": "京东集团-ＳＷ",
+      "code": "09618.HK",
+      "close": 102.3,
+      "chg_pct": 0.49,
+      "amount_yi": 6.7
+    },
+    {
+      "rank": 41,
+      "name": "中国人寿",
+      "code": "02628.HK",
+      "close": 23.06,
+      "chg_pct": 1.14,
+      "amount_yi": 6.69
+    },
+    {
+      "rank": 42,
+      "name": "汇丰控股",
+      "code": "00005.HK",
+      "close": 129.0,
+      "chg_pct": 0.39,
+      "amount_yi": 6.55
+    },
+    {
+      "rank": 43,
+      "name": "中国海洋石油",
+      "code": "00883.HK",
+      "close": 21.34,
+      "chg_pct": 0.19,
+      "amount_yi": 6.47
+    },
+    {
+      "rank": 44,
+      "name": "理想汽车-Ｗ",
+      "code": "02015.HK",
+      "close": 43.22,
+      "chg_pct": -2.92,
+      "amount_yi": 5.95
+    },
+    {
+      "rank": 45,
+      "name": "华润置地",
+      "code": "01109.HK",
+      "close": 29.24,
+      "chg_pct": 1.11,
+      "amount_yi": 5.94
+    },
+    {
+      "rank": 46,
+      "name": "招商银行",
+      "code": "03968.HK",
+      "close": 51.85,
+      "chg_pct": 0.97,
+      "amount_yi": 5.77
+    },
+    {
+      "rank": 47,
+      "name": "兖矿能源",
+      "code": "01171.HK",
+      "close": 11.26,
+      "chg_pct": 3.4,
+      "amount_yi": 5.75
+    },
+    {
+      "rank": 48,
+      "name": "农业银行",
+      "code": "01288.HK",
+      "close": 6.445,
+      "chg_pct": -0.69,
+      "amount_yi": 5.65
+    },
+    {
+      "rank": 49,
+      "name": "博雷顿",
+      "code": "01333.HK",
+      "close": 10.0,
+      "chg_pct": -55.16,
+      "amount_yi": 5.62
+    },
+    {
+      "rank": 50,
+      "name": "中电控股",
+      "code": "00002.HK",
+      "close": 79.45,
+      "chg_pct": 0.25,
+      "amount_yi": 5.52
+    }
   ]
 }
